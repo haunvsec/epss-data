@@ -2,12 +2,12 @@
   "schema_version": 1,
   "source": "FIRST EPSS",
   "source_url": "https://epss.empiricalsecurity.com/epss_scores-current.csv.gz",
-  "fetched_at": "2026-12-19T14:28:23Z",
-  "score_date": "2026-12-19",
-  "score_timestamp": "2026-12-19T12:00:20Z",
+  "fetched_at": "2026-12-20T13:41:57Z",
+  "score_date": "2026-12-20",
+  "score_timestamp": "2026-12-20T12:00:21Z",
   "model_version": "v2026.06.15",
-  "record_count": 430779,
-  "sha256": "3601cd2e367391ef13140862d4aedd6c5b7d39a1f99270f7ff4d6d130a00d920",
-  "compressed_bytes": 3015994,
-  "snapshot": "snapshots/2026/epss_scores-2026-12-19.csv.gz"
+  "record_count": 431160,
+  "sha256": "5c39b45ab7297224da824746b923154ad782541f2ba4316daaf6e8e9c9034e97",
+  "compressed_bytes": 3018533,
+  "snapshot": "snapshots/2026/epss_scores-2026-12-20.csv.gz"
 }
